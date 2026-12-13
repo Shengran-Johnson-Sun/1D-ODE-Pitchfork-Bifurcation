@@ -10,7 +10,7 @@ This project visualizes the 1D scalar ordinary differential equation:
 $$\dot{x} = f(x) = ax - x^3$$
 
 Because this is a 1D system, stability is determined purely by the sign of the linearization rate at the equilibrium $x^\*\$:
-$$\lambda = f'(x^*) = a - 3(x^*)^2$$
+$$\lambda = f'(x^\*\) = a - 3(x^\*\)^2$$
 
 - For $a \le 0$, $x^* = 0$ is the only equilibrium and is asymptotically stable $\lambda \le 0$.
 - For $a > 0$, the origin becomes unstable $\lambda \ge 0$, and two new stable equilibria emerge at $x^* = \pm\sqrt{a}$. This is the exact point of a supercritical pitchfork bifurcation.
