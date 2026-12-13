@@ -2,6 +2,8 @@
 
 An interactive web-based visualization of a one-dimensional (scalar) dynamical system, developed as part of my Directed Reading Program (DRP) on Perturbations and Stability of Differential Equations at Imperial College London.
 
+This project is built using an AI-agent-driven workflow (Copilot). The mathematical model and system constraints were provided by me, while the agent generated the boilerplate code. I conducted the mathematical review and debugging.
+
 ![Demo](demo_1d_pitchfork.png)
 
 ## Mathematical Background
